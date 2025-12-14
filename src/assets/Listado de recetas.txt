@@ -1,0 +1,29 @@
+Receta: Arroz con leche
+Imagen: assets/icon/arroz-con-leche.png
+
+Receta: Elote loco
+Imagen: assets/icon/elote-loco.png
+
+Receta: Enchilada
+Imagen: assets/icon/enchilada.png
+
+Receta: Marquesote
+Imagen: assets/icon/marquesote.png
+
+Receta: Pastelitos
+Imagen: assets/icon/pastelitos.png
+
+Receta: Pupusas
+Imagen: assets/icon/pupusas.png
+
+Receta: Quesadilla
+Imagen: assets/icon/quesadilla.png
+
+Receta: Tamales
+Imagen: assets/icon/tamales.png
+
+Receta: Tres leches
+Imagen: assets/icon/tres-leches.png
+
+Receta: Yuca frita
+Imagen: assets/icon/yuca-frita.png
